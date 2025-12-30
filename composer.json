@@ -1,0 +1,14 @@
+{
+    "name": "arxworks/fortress",
+    "description": "Foundation layer for ArxWorks tooling.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "ArxWorks\\Fortress\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.3"
+    }
+}
